@@ -55,3 +55,8 @@ variable "tags" {
   type        = map(string)
   description = "Tags"
 }
+
+variable "vpc_id" {
+  description = "The VPC id to create the security group in"
+  type        = string
+}
