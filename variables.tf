@@ -50,3 +50,8 @@ variable "private_key_path" {
   description = "Ruta para guardar la llave privada"
   type        = string
 }
+
+variable "tags" {
+  type        = map(string)
+  description = "Tags"
+}
