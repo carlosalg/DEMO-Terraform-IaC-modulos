@@ -1,5 +1,5 @@
 module "module_security_group" {
-  source    = ".modules/security_group"
+  source    = "./modules/security_group"
   sg_config = var.sg_config
   tags      = var.tags
   project   = var.proyecto
