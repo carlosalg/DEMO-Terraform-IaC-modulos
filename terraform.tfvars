@@ -23,7 +23,7 @@ ec2_config = {
     }
 
     root_block_device = {
-      volume_size = 80
+      volume_size = 10
       volume_type = "gp3"
       iops        = 3000
     }
